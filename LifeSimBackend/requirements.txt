@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+websockets
+requests
+chromadb
+python-multipart
